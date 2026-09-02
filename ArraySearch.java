@@ -1,0 +1,37 @@
+import java.util.Scanner;
+public class ArraySearch
+{
+    public static void main(String[] args)
+    {
+        String[][] seasons = {
+            {"January", "Winter"},
+            {"February", "Winter"},
+            {"March", "Spring"},
+            {"April", "Spring"},
+            {"May", "Spring"},
+            {"June", "Summer"},
+            {"July", "Summer"},
+            {"August", "Summer"},
+            {"September", "Autumn"},
+            {"October", "Autumn"},
+            {"November", "Autumn"},
+            {"December", "Winter"}
+        };
+        Scanner scnr = new Scanner(System.in);
+        System.out.println("Enter a month: ");
+        String month = scnr.nextLine();
+        // Find the month in the 2D array
+        boolean found = false;  // <== FLAG
+        for(String[] row : seasons) {
+            if(row[0].equalsIgnoreCase(month)) {
+                System.out.println("The season for " +
+                month + " is " + row[1]);
+                found = true;
+            } 
+        }
+        if(!found) {
+            System.out.println("Not found");
+        }
+        
+    }
+}

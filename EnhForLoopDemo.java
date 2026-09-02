@@ -26,5 +26,13 @@ public class EnhForLoopDemo
         {
             System.out.println(element);
         }
+
+        // Example: Using an enhanced for loop to traverse an array of strings
+        String[] devices = {"Phone", "Projector", "Pointer"};
+        // Print all the values with an enhanced for loop
+        for(String e : devices)
+        {
+            System.out.println(e);
+        }
     }
 }
